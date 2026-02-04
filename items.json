@@ -2,5 +2,9 @@
     "2": {
         "name": "Mobile",
         "price": 35000.0
+    },
+    "3": {
+        "name": "water can",
+        "price": 35000.0
     }
 }

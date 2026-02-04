@@ -1,3 +1,7 @@
-uvicorn 
+uvicorn
 fastapi
 pydantic
+python-dotenv
+httpx
+python-multipart
+Pillow
